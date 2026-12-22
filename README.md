@@ -7,5 +7,5 @@ Technologies : HTML, CSS, & BDD (SQL)
 Looking for an internship as a junior dev or an IT helpdesk person, in order to validate my second year of BTS and gain experience 
 a 5 week to 1month internship beginning of january urgently
 
-Portfolio :- https://pitaochai2-afk.github.io
+Portfolio :- https://github.com/pitaochai2-afk
 Email :- pitaochai5@gmail.com
