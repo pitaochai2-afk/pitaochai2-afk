@@ -4,7 +4,7 @@ BTS SIO (SLAM) student in France, interested in Web ,application and Game develo
 
 Technologies : HTML, CSS, & BDD (SQL)
 
-Looking for an internship as a junior dev or helpdelk in order to validate my second year of BTS and gain experience 
+Looking for an internship as a junior dev or an IT helpdesk person, in order to validate my second year of BTS and gain experience 
 a 5 week to 1month internship beginning of january urgently
 
 Portfolio :- https://pitaochai2-afk.github.io
