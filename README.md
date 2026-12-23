@@ -8,4 +8,4 @@ Looking for an internship as a junior dev or an IT helpdesk person, in order to 
 a 5 week to 1month internship beginning of january urgently
 
 Portfolio :- https://github.com/pitaochai2-afk
-Email :- pitaochai5@gmail.com
+Email :- pitaochai2@gmail.com
